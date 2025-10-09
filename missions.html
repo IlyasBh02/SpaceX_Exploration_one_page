@@ -1,82 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SpaceX Exploration</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Missions - SpaceX Exploration</title>
+  <link rel="stylesheet" href="css/missions.css">
 </head>
 <body>
-  <!-- NAVIGATION -->
   <nav class="navbar">
     <div class="logo">🚀 SpaceX Exploration</div>
     <ul class="nav-links">
-      <li><a href="#banner">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="missions.html">Missions</a></li>
-      <li><a href="technology.html">Technology</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="missions.html" class="active">Missions</a></li>
+      <li><a href="technologies.html">Technologies</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- MAIN BANNER -->
-  <section class="banner" id="banner">
-    <div class="banner-overlay"></div>
-    <div class="banner-content">
-      <h1>Exploring the Stars</h1>
-      <p>Embark on humanity’s greatest adventure — from Earth to Mars and beyond.</p>
-      <button class="btn">Discover More</button>
+  <section class="missions">
+    <div class="container">
+      <h1>Our Missions</h1>
+      <p class="missions-intro">SpaceX is leading the way in space exploration with groundbreaking missions that push the boundaries of what's possible.</p>
+      
+      <div class="mission-list">
+        <div class="mission-card">
+          <div class="mission-image">
+            <img src="images/falcon9.jpg" alt="Falcon 9 Launch">
+            <div class="mission-overlay">
+              <span class="mission-status">Active</span>
+            </div>
+          </div>
+          <div class="mission-content">
+            <h2>Falcon 9</h2>
+            <p class="mission-description">The world's first orbital class reusable rocket. Falcon 9 has revolutionized space travel with its ability to land and fly again.</p>
+            <div class="mission-stats">
+              <div class="stat">
+                <span class="stat-number">200+</span>
+                <span class="stat-label">Launches</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Landings</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-image">
+            <img src="images/starship.jpg" alt="Starship">
+            <div class="mission-overlay">
+              <span class="mission-status">In Development</span>
+            </div>
+          </div>
+          <div class="mission-content">
+            <h2>Starship</h2>
+            <p class="mission-description">The fully reusable spacecraft designed for interplanetary travel. Starship will carry humans to Mars and beyond.</p>
+            <div class="mission-stats">
+              <div class="stat">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Meters Tall</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">100+</span>
+                <span class="stat-label">Tons to Orbit</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-image">
+            <img src="images/crew-dragon.jpg" alt="Crew Dragon">
+            <div class="mission-overlay">
+              <span class="mission-status">Active</span>
+            </div>
+          </div>
+          <div class="mission-content">
+            <h2>Crew Dragon</h2>
+            <p class="mission-description">America's spacecraft for human spaceflight. Crew Dragon has restored human spaceflight capability to the United States.</p>
+            <div class="mission-stats">
+              <div class="stat">
+                <span class="stat-number">7</span>
+                <span class="stat-label">Crew Capacity</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">ISS</span>
+                <span class="stat-label">Destination</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-image">
+            <img src="images/starlink.jpg" alt="Starlink">
+            <div class="mission-overlay">
+              <span class="mission-status">Active</span>
+            </div>
+          </div>
+          <div class="mission-content">
+            <h2>Starlink</h2>
+            <p class="mission-description">Building a global network of high-speed internet satellites to provide internet access to underserved areas worldwide.</p>
+            <div class="mission-stats">
+              <div class="stat">
+                <span class="stat-number">4000+</span>
+                <span class="stat-label">Satellites</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">60+</span>
+                <span class="stat-label">Countries</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-image">
+            <img src="images/mars.jpg" alt="Mars Mission">
+            <div class="mission-overlay">
+              <span class="mission-status">Future</span>
+            </div>
+          </div>
+          <div class="mission-content">
+            <h2>Mars Mission</h2>
+            <p class="mission-description">Making life multiplanetary. Our ultimate goal is to establish a self-sustaining city on Mars.</p>
+            <div class="mission-stats">
+              <div class="stat">
+                <span class="stat-number">2029</span>
+                <span class="stat-label">Target Year</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">100</span>
+                <span class="stat-label">Passengers</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mission-card">
+          <div class="mission-image">
+            <img src="images/artemis.jpg" alt="Artemis Program">
+            <div class="mission-overlay">
+              <span class="mission-status">Active</span>
+            </div>
+          </div>
+          <div class="mission-content">
+            <h2>Artemis Program</h2>
+            <p class="mission-description">Partnering with NASA to return humans to the Moon and establish a sustainable lunar presence.</p>
+            <div class="mission-stats">
+              <div class="stat">
+                <span class="stat-number">2025</span>
+                <span class="stat-label">Target Year</span>
+              </div>
+              <div class="stat">
+                <span class="stat-number">Moon</span>
+                <span class="stat-label">Destination</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
-
-
-  <!-- MISSIONS -->
-  <section class="section dark" id="missions">
-    <h2>Recent Missions</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/GPS_III_7_pad39a_DSC_3066_desktop_d42e3b3aa1.jpg" alt="Crew Dragon">
-        <h3>GPS III-7 Mission</h3>
-        <p> was the fourth flight for the first stage booster supporting this mission, which previously launched CRS-32, NROL-69, and a Starlink mission.</p>
-      </div>
-      <div class="card">
-        <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/20251007_Starlink_10_59_Streak_DSC_00975_31a83c61e9.jpg" alt="Falcon 9">
-        <h3>Starlink Mission </h3>
-        <p>This was the eighth flight for the first stage booster supporting this mission, which previously launched CRS-33, O3b mPOWER-E, Crew-10, Bandwagon-3, O3b mPOWER-D, and now three Starlink missions. </p>
-      </div>
-      <div class="card">
-        <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/IMAP_Wpondh_IMG_8198_desktop_44e34d4bf6.jpg" alt="Starship">
-        <h3>IMAP Mission</h3>
-        <p>This was the second flight for the first stage booster supporting this mission, which previously supported KF-01.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- TECHNOLOGY -->
-  <section class="section" id="tech">
-    <h2>Innovative Technology</h2>
-    <div class="tech-list">
-      <p>Reusable rocket boosters reducing the cost of space travel.</p>
-      <p>Autonomous landing systems and precision navigation.</p>
-      <p>AI-powered flight analysis and telemetry systems.</p>
-      <p>Next-gen propulsion technology for deep space missions.</p>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
+  
   <footer>
-    <p>© 2025 SpaceX Exploration — Student Project</p>
+    <p>© 2025 SpaceX Exploration | Designed with ❤️ for the Future</p>
   </footer>
-
-  <script>
-    // Reveal sections on scroll
-    const sections = document.querySelectorAll('.section');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.2 });
-    sections.forEach(sec => observer.observe(sec));
-  </script>
+  
+  <script src="js/script.js"></script>
 </body>
 </html>

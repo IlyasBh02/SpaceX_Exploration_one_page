@@ -1,102 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SpaceX Exploration</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- NAVIGATION -->
   <nav class="navbar">
     <div class="logo">🚀 SpaceX Exploration</div>
     <ul class="nav-links">
-      <li><a href="#banner">Home</a></li>
-      <li><a href="about.html">About</a></li>
+      <li><a href="index.html" class="active">Home</a></li>
       <li><a href="missions.html">Missions</a></li>
-      <li><a href="technology.html">Technology</a></li>
-      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="technologies.html">Technologies</a></li>
+      <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
 
-  <!-- MAIN BANNER -->
-  <section class="banner" id="banner">
-    <div class="banner-overlay"></div>
-    <div class="banner-content">
-      <h1>Exploring the Stars</h1>
-      <p>Embark on humanity’s greatest adventure — from Earth to Mars and beyond.</p>
-      <button class="btn">Discover More</button>
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Explore the Universe with SpaceX</h1>
+      <p>Pushing the boundaries of human exploration beyond Earth.</p>
+      <a href="missions.html" class="btn">Discover Our Missions</a>
     </div>
   </section>
 
-  <!-- ABOUT SECTION -->
-  <section class="section" id="about">
-    <h2>About SpaceX</h2>
-    <p>
-      SpaceX designs, manufactures, and launches advanced rockets and spacecraft.
-      Founded by Elon Musk, its goal is to make space travel accessible and enable
-      the colonization of Mars. Through constant innovation, SpaceX continues to push
-      the limits of human exploration.
-    </p>
+  <section class="about">
+    <div class="container">
+      <h2>About SpaceX</h2>
+      <p>SpaceX is revolutionizing space technology, with the ultimate goal of enabling people to live on other planets. Founded in 2002 by Elon Musk, SpaceX has become the world's leading private space company.</p>
+    </div>
   </section>
 
-  <!-- MISSIONS -->
-  <section class="section dark" id="missions">
-    <h2>Recent Missions</h2>
-    <div class="cards">
-      <div class="card">
-        <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/GPS_III_7_pad39a_DSC_3066_desktop_d42e3b3aa1.jpg" alt="Crew Dragon">
-        <h3>GPS III-7 Mission</h3>
-        <p> was the fourth flight for the first stage booster supporting this mission, which previously launched CRS-32, NROL-69, and a Starlink mission.</p>
-      </div>
-      <div class="card">
-        <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/20251007_Starlink_10_59_Streak_DSC_00975_31a83c61e9.jpg" alt="Falcon 9">
-        <h3>Starlink Mission </h3>
-        <p>This was the eighth flight for the first stage booster supporting this mission, which previously launched CRS-33, O3b mPOWER-E, Crew-10, Bandwagon-3, O3b mPOWER-D, and now three Starlink missions. </p>
-      </div>
-      <div class="card">
-        <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/IMAP_Wpondh_IMG_8198_desktop_44e34d4bf6.jpg" alt="Starship">
-        <h3>IMAP Mission</h3>
-        <p>This was the second flight for the first stage booster supporting this mission, which previously supported KF-01.</p>
+  <section class="highlights">
+    <div class="container">
+      <h2>Our Achievements</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>200+</h3>
+          <p>Successful Launches</p>
+        </div>
+        <div class="stat-item">
+          <h3>100+</h3>
+          <p>Rocket Landings</p>
+        </div>
+        <div class="stat-item">
+          <h3>4000+</h3>
+          <p>Starlink Satellites</p>
+        </div>
+        <div class="stat-item">
+          <h3>Mars</h3>
+          <p>Next Destination</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- TECHNOLOGY -->
-  <section class="section" id="tech">
-    <h2>Innovative Technology</h2>
-    <div class="tech-list">
-      <p>Reusable rocket boosters reducing the cost of space travel.</p>
-      <p>Autonomous landing systems and precision navigation.</p>
-      <p>AI-powered flight analysis and telemetry systems.</p>
-      <p>Next-gen propulsion technology for deep space missions.</p>
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Explore?</h2>
+      <p>Join us on our journey to make life multiplanetary.</p>
+      <a href="contact.html" class="btn">Get in Touch</a>
     </div>
   </section>
 
-  <!-- GALLERY -->
-  <section class="section dark" id="gallery">
-    <h2>Discover Space</h2>
-    <div class="gallery">
-      <img src="https://www.starlink.com/public-files/home_a_feature1_d.webp" alt="Starlink">
-      <img src="https://www.spacex.com/assets/images/vehicles/dragon/dragon_feature.jpg">
-      <img src="https://sxcontent9668.azureedge.us/cms-assets/assets/Vandy_desktop1_686164ccc7.jpg" alt="Starship Launch">
-    </div>
-  </section>
-
-  <!-- FOOTER -->
   <footer>
-    <p>© 2025 SpaceX Exploration — Student Project</p>
+    <p>© 2025 SpaceX Exploration | Designed with ❤️ for the Future</p>
   </footer>
-
-  <script>
-    // Reveal sections on scroll
-    const sections = document.querySelectorAll('.section');
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
-      });
-    }, { threshold: 0.2 });
-    sections.forEach(sec => observer.observe(sec));
-  </script>
+  
+  <script src="js/script.js"></script>
 </body>
 </html>

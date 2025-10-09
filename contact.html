@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpaceX Exploration | Contact</title>
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">🚀 SpaceX Exploration</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="missions.html">Missions</a></li>
+      <li><a href="technologies.html">Technologies</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="banner contact-banner">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+      <h1>Join Our Journey</h1>
+      <p>Have questions or ideas? Contact the SpaceX Exploration team.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <p>We're always excited to hear from space enthusiasts, potential collaborators, and anyone passionate about the future of space exploration.</p>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div class="contact-text">
+                <h3>Email</h3>
+                <p>info@spacex-exploration.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">🌍</div>
+              <div class="contact-text">
+                <h3>Location</h3>
+                <p>Hawthorne, California</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">🚀</div>
+              <div class="contact-text">
+                <h3>Mission</h3>
+                <p>Making life multiplanetary</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-container">
+          <form class="contact-form" id="contactForm">
+            <h2>Send us a Message</h2>
+            
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="">Select a topic</option>
+                <option value="general">General Inquiry</option>
+                <option value="missions">Mission Information</option>
+                <option value="technology">Technology Questions</option>
+                <option value="careers">Career Opportunities</option>
+                <option value="partnership">Partnership</option>
+                <option value="media">Media Inquiry</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell us about your interest in space exploration..."></textarea>
+            </div>
+            
+            <div class="form-group checkbox-group">
+              <input type="checkbox" id="newsletter" name="newsletter">
+              <label for="newsletter">Subscribe to our newsletter for the latest SpaceX updates</label>
+            </div>
+            
+            <button type="submit" class="submit-btn">
+              <span>Send Message</span>
+              <div class="btn-icon">🚀</div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 SpaceX Exploration | Designed with ❤️ for the Future</p>
+  </footer>
+  
+  <script src="js/script.js"></script>
+</body>
+</html>

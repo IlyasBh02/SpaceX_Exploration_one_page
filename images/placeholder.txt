@@ -1,0 +1,24 @@
+# Image Placeholders
+
+This directory should contain the following images for the website to display properly:
+
+## Required Images:
+- banner.jpg (already exists) - Hero background image
+- falcon9.jpg - Falcon 9 rocket image
+- starship.jpg - Starship spacecraft image  
+- crew-dragon.jpg - Crew Dragon capsule image
+- starlink.jpg - Starlink satellite constellation image
+- mars.jpg - Mars mission concept image
+- artemis.jpg - Artemis program image
+
+## Image Specifications:
+- Format: JPG or PNG
+- Resolution: Minimum 800x600px
+- Optimization: Compressed for web delivery
+- Aspect Ratio: 16:9 or 4:3 recommended
+
+## Usage:
+These images are referenced in the HTML files and should be placed in this directory to ensure proper display of the website content.
+
+## Note:
+For a production website, these would be high-quality SpaceX images. For this student project, placeholder images or stock photos can be used.
