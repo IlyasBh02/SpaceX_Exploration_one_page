@@ -1,11 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
+/* Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Base */
 body {
   font-family: 'Poppins', sans-serif;
   background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
@@ -13,43 +15,10 @@ body {
   min-height: 100vh;
 }
 
-.navbar {
-  background: rgba(0,0,0,0.8);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 15px 40px;
-  position: fixed;
-  width: 100%;
-  top: 0;
-  z-index: 1000;
-  backdrop-filter: blur(10px);
-}
+/* Navbar */
+/* navbar styles moved to base.css */
 
-.logo {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #00bcd4;
-}
-
-.nav-links {
-  display: flex;
-  gap: 25px;
-  list-style: none;
-}
-
-.nav-links a {
-  color: white;
-  text-decoration: none;
-  transition: 0.3s;
-  font-weight: 500;
-}
-
-.nav-links a:hover, .nav-links a.active {
-  color: #00bcd4;
-  transform: translateY(-2px);
-}
-
+/* Banner */
 .banner {
   height: 50vh;
   background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../images/banner.jpg') no-repeat center/cover;
@@ -88,6 +57,7 @@ body {
   opacity: 0.9;
 }
 
+/* Layout */
 .container {
   max-width: 1200px;
   margin: 0 auto;
@@ -105,6 +75,7 @@ body {
   align-items: start;
 }
 
+/* Contact Info */
 .contact-info h2 {
   font-size: 2.5rem;
   margin-bottom: 20px;
@@ -165,6 +136,7 @@ body {
   opacity: 0.9;
 }
 
+/* Contact Form */
 .contact-form-container {
   background: rgba(255, 255, 255, 0.05);
   padding: 40px;
@@ -271,7 +243,7 @@ body {
   transform: translateX(5px);
 }
 
-/* Responsive Design */
+/* Responsive */
 @media (max-width: 768px) {
   .navbar {
     padding: 10px 20px;
@@ -303,17 +275,7 @@ body {
   }
 }
 
-/* FOOTER */
-footer {
-  background: rgba(0, 0, 0, 0.8);
-  padding: 30px 0;
-  text-align: center;
-  color: #ccc;
-  border-top: 1px solid rgba(0, 188, 212, 0.2);
-  margin-top: 50px;
-}
+/* Footer */
+/* footer styles moved to base.css */
 
-footer p {
-  margin: 0;
-  font-size: 0.9rem;
-}
+
