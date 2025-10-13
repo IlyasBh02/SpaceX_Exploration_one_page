@@ -58,6 +58,7 @@ body {
   background: rgba(255, 255, 255, 0.05);
   padding: 30px;
   border-radius: 20px;
+  transition: all 0.3s ease;
   border: 1px solid rgba(0, 188, 212, 0.2);
   backdrop-filter: blur(10px);
   text-align: left;
@@ -169,7 +170,7 @@ body {
   line-height: 1.5;
 }
 
-/* Responsive */
+/*////////// Responsive /////////////*/
 @media (max-width: 768px) {
   .navbar {
     padding: 10px 20px;

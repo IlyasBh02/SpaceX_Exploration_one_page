@@ -30,6 +30,15 @@ body {
   text-align: center;
 }
 
+.bt-miss{
+ background: red;
+
+}
+
+.abtmiss{
+  background: #0000;
+}
+
 .missions h1 {
   font-size: 3rem;
   margin-bottom: 20px;
